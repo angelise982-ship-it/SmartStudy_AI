@@ -1,0 +1,8 @@
+Course: Introduction to Artificial Intelligence
+
+The fictional final project is due Friday, December 4, 2026.
+
+Students must submit a PDF report.
+
+The project includes document retrieval, evaluation,
+safety guardrails, and human approval.

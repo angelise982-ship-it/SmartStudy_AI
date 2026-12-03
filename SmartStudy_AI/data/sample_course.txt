@@ -1,0 +1,11 @@
+Course: Introduction to Artificial Intelligence
+
+The fictional final project is due Friday, December 4.
+
+Students must submit a PDF report.
+
+The final project includes a working AI agent,
+a project report, and a recorded demonstration.
+
+The project must include safety guardrails,
+document retrieval, evaluation, and human approval.
